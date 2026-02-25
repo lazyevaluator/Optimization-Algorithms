@@ -1,4 +1,4 @@
-# 🚀 OPAlgos - An educational library of optimization algorithms (at least in the textbooks)
+# 🚀 OPAlgos - An educational library of optimization algorithms
 
 
 ## Implemented Algorithms
